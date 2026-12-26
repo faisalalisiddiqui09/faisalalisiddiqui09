@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Faisal Ali
 
-<!--
-**faisalalisiddiqui09/faisalalisiddiqui09** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Market and customer research professional with 4 years of experience (NielsenIQ, export marketing). M.A. International Management (HTW Dresden), BBA (IBA Karachi). Based in Dresden, Germany.
 
-Here are some ideas to get you started:
+## What I do
+- Customer and market insight: surveys, segmentation, brand health tracking, competitor benchmarking
+- Analytics and reporting: Power BI, Excel, SPSS, R
+- Turning data into clear recommendations for senior stakeholders
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected work
+- **Analytics Portfolio in R** (pinned repository): A/B testing, segmentation, marketing mix regression, customer lifetime value, text mining, dashboards (coursework)
+- Case studies and a Power BI dashboard, in the same repository: Hera brand share recovery, Olpers shopper study (group project, IBA), Stephen Curry shot dashboard
+
+## Skills
+Excel (advanced), Power BI, SPSS, R, Qualtrics, SQL, PowerPoint
+
+## Contact
+[LinkedIn](https://www.linkedin.com/in/faisal-ali-siddiqui/) | faisalali_901@hotmail.com
